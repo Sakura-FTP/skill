@@ -18,14 +18,6 @@
     └── knowledge-sources.md        # 素材来源 + 联网规则
 ```
 
-## 安装
-
-把 `霜月-skill/` 整个目录放到用户级 skills 目录：
-
-- **Windows**：`C:\Users\<你>\.workbuddy\skills\`
-- **macOS / Linux**：`~/.workbuddy/skills/`
-
-然后在对话里说"用我的方式回答 / 扮演我 / 霜月口吻"即可触发。
 
 ## 素材来源
 
